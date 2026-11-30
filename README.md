@@ -119,19 +119,14 @@
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <!-- ================= SNAKE ANIMATION ================= -->
-## 🐍 Contribuições Animadas
-
+## 🐍
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuriiSw/yuriiSw/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yuriiSw/yuriiSw/output/github-contribution-grid-snake.svg">
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/yuriiSw/yuriiSw/output/github-contribution-grid-snake.svg">
+    <img alt="🐍 Gerando a cobrinha... Aguarde a GitHub Action rodar!" src="https://raw.githubusercontent.com/yuriiSw/yuriiSw/output/github-contribution-grid-snake.svg" width="100%">
   </picture>
 </div>
-
-> 🐍 Requer configurar a GitHub Action do [Platane/snk](https://github.com/Platane/snk) no seu repositório de perfil.
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <!-- ================= FOOTER ANIMADO ================= -->
 ## 📫 Vamos conversar?
