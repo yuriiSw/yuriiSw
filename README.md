@@ -69,22 +69,18 @@
 
 </div>
 
-<!-- ================= STATS COM EFEITO GLOW ================= -->
+<!-- ================= STATS ================= -->
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
   <a href="https://github.com/yuriiSw">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=yuriiSw&count_private=true&include_all_commits=true&show_icons=true&theme=tokyonight&hide_border=true&show_owner=true&locale=pt-br&border_radius=12&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&bg_color=0d1117"/>
+    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=yuriiSw&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&border_radius=12&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&bg_color=0d1117"/>
     <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuriiSw&theme=tokyonight&hide_border=true&layout=compact&locale=pt-br&border_radius=12&title_color=00d9ff&text_color=c9d1d9&bg_color=0d1117"/>
   </a>
 </div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuriiSw&theme=tokyonight&hide_border=true&locale=pt_BR&border_radius=12&stroke=00d9ff&ring=00d9ff&fire=ff6b6b&currStreakLabel=00d9ff" alt="Streak"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yuriiSw&theme=tokyo-night&hide_border=true&area=true&custom_title=Atividade%20de%20Contribui%C3%A7%C3%A3o&point=00d9ff&line=00d9ff" alt="Gráfico de atividade" width="100%"/>
 </div>
 
 <!-- ================= TROFÉUS ================= -->
@@ -96,37 +92,24 @@
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-<!-- ================= PROJETOS ================= -->
+<!-- ================= PROJETOS (OPCIONAL) ================= -->
 ## 📌 Projetos em Destaque
 
 <div align="center">
-  <a href="https://github.com/yuriiSw/repo1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuriiSw&repo=repo1&theme=tokyonight&hide_border=true&border_radius=12&title_color=00d9ff&icon_color=00d9ff"/>
+  <!-- ⚠️ ATENÇÃO: Substitua "NOME-DO-REPOSITORIO" pelos nomes reais dos seus projetos no GitHub -->
+  
+  <a href="https://github.com/yuriiSw/NOME-DO-REPOSITORIO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuriiSw&repo=NOME-DO-REPOSITORIO&theme=tokyonight&hide_border=true&border_radius=12&title_color=00d9ff&icon_color=00d9ff"/>
   </a>
-  <a href="https://github.com/yuriiSw/repo2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuriiSw&repo=repo2&theme=tokyonight&hide_border=true&border_radius=12&title_color=00d9ff&icon_color=00d9ff"/>
-  </a>
-  <a href="https://github.com/yuriiSw/repo3">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuriiSw&repo=repo3&theme=tokyonight&hide_border=true&border_radius=12&title_color=00d9ff&icon_color=00d9ff"/>
-  </a>
-  <a href="https://github.com/yuriiSw/repo4">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuriiSw&repo=repo4&theme=tokyonight&hide_border=true&border_radius=12&title_color=00d9ff&icon_color=00d9ff"/>
-  </a>
-</div>
 
-> ⚠️ **Substitua** `repo1`, `repo2`... pelos nomes reais dos seus repositórios.
+  <!-- Se não tiver um segundo projeto, pode apagar este bloco abaixo -->
+  <a href="https://github.com/yuriiSw/NOME-DO-OUTRO-REPOSITORIO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuriiSw&repo=NOME-DO-OUTRO-REPOSITORIO&theme=tokyonight&hide_border=true&border_radius=12&title_color=00d9ff&icon_color=00d9ff"/>
+  </a>
+  
+</div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-<!-- ================= SNAKE ANIMATION ================= -->
-## 🐍
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuriiSw/yuriiSw/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yuriiSw/yuriiSw/output/github-contribution-grid-snake.svg">
-    <img alt="🐍 Gerando a cobrinha... Aguarde a GitHub Action rodar!" src="https://raw.githubusercontent.com/yuriiSw/yuriiSw/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
-</div>
 
 <!-- ================= FOOTER ANIMADO ================= -->
 ## 📫 Vamos conversar?
