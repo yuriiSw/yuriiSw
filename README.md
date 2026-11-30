@@ -83,30 +83,16 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuriiSw&theme=tokyonight&hide_border=true&locale=pt_BR&border_radius=12&stroke=00d9ff&ring=00d9ff&fire=ff6b6b&currStreakLabel=00d9ff" alt="Streak"/>
 </div>
 
-<!-- ================= TROFÉUS ================= -->
-## 🏆 Troféus do GitHub
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=yuriiSw&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10"/>
-</div>
-
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-<!-- ================= PROJETOS (OPCIONAL) ================= -->
-## 📌 Projetos em Destaque
+<!-- ================= SNAKE ANIMATION ================= -->
 
 <div align="center">
-  <!-- ⚠️ ATENÇÃO: Substitua "NOME-DO-REPOSITORIO" pelos nomes reais dos seus projetos no GitHub -->
-  
-  <a href="https://github.com/yuriiSw/NOME-DO-REPOSITORIO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuriiSw&repo=NOME-DO-REPOSITORIO&theme=tokyonight&hide_border=true&border_radius=12&title_color=00d9ff&icon_color=00d9ff"/>
-  </a>
-
-  <!-- Se não tiver um segundo projeto, pode apagar este bloco abaixo -->
-  <a href="https://github.com/yuriiSw/NOME-DO-OUTRO-REPOSITORIO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuriiSw&repo=NOME-DO-OUTRO-REPOSITORIO&theme=tokyonight&hide_border=true&border_radius=12&title_color=00d9ff&icon_color=00d9ff"/>
-  </a>
-  
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuriiSw/yuriiSw/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yuriiSw/yuriiSw/output/github-contribution-grid-snake.svg">
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/yuriiSw/yuriiSw/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
