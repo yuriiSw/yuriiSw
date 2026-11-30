@@ -10,9 +10,12 @@
 <!-- ================= TYPING ANIMATION ================= -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&multiline=true&width=700&height=100&lines=Ol%C3%A1%2C+eu+sou+Yuri+Woycick+%F0%9F%91%8B;Analista+de+TI+%7C+Desenvolvedor+Backend;Apaixonado+por+Dados+e+Cloud+%E2%98%81%EF%B8%8F" alt="Typing SVG"/>
+    <!-- Aumentei o height de 100 para 160 para não cortar as 3 linhas -->
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&multiline=true&width=700&height=160&lines=Ol%C3%A1%2C+eu+sou+Yuri+Woycick+%F0%9F%91%8B;Analista+de+TI+%7C+Desenvolvedor+Backend;Apaixonado+por+Dados+e+Cloud+%E2%98%81%EF%B8%8F" alt="Typing SVG"/>
   </a>
 </div>
+
+<br/> <!-- Adicionei esta quebra de linha para afastar do badge -->
 
 <!-- ================= BADGES SOCIAIS ================= -->
 <div align="center">
@@ -27,7 +30,6 @@
   </a>
   <img src="https://komarev.com/ghpvc/?username=yuriiSw&style=for-the-badge&color=00d9ff&label=VISITAS+NO+PERFIL"/>
 </div>
-
 <br/>
 
 <!-- ================= DIVISOR ANIMADO ================= -->
