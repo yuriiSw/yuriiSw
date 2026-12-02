@@ -19,21 +19,21 @@
 <!-- ================= BADGES SOCIAIS ================= -->
 <div align="center">
   <a href="https://www.linkedin.com/in/yuriwds/" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Yuri Woycick"/>
   </a>
   <a href="mailto:yuriwoycick@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
+    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar e-mail para yuriwoycick@gmail.com"/>
   </a>
   <a href="https://github.com/yuriiSw" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub de Yuri Woycick (@yuriiSw)"/>
   </a>
   <a href="https://yuriisw.github.io/portifoliov1/" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfólio"/>
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfólio online de Yuri Woycick"/>
   </a>
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=yuriiSw&label=Visitas%20no%20perfil&color=00d9ff&style=for-the-badge" alt="Contador de visitas no perfil"/>
+  <img src="https://komarev.com/ghpvc/?username=yuriiSw&label=Visitas%20no%20perfil&color=00d9ff&style=for-the-badge" alt="Contador de visitas do perfil no GitHub"/>
 </div>
 
 <br/>
@@ -50,10 +50,10 @@
       <ul>
         <li>🎓 Formado em <b>Sistemas de Informação</b> pela FMU (2022–2025)</li>
         <li>💼 Atuo como <b>Analista de TI</b> e <b>Desenvolvedor Backend</b></li>
-        <li>🏢 Passei pelo suporte N1 e N2 no <b>Procon-SP</b> e no <b>Mercado Livre</b></li>
+        <li>🏢 Atuei no suporte N1 e N2 no <b>Procon-SP</b> e no <b>Mercado Livre</b></li>
         <li>🎯 Meu foco hoje está em <b>bancos de dados</b>, <b>infraestrutura</b> e <b>automação</b></li>
-        <li>📚 Estudo <b>SQL</b> a fundo e me preparo para a <b>AWS Certified Cloud Practitioner</b></li>
-        <li>🌱 Busco oportunidades para trabalhar em sistemas <b>estáveis e preparados para crescer</b></li>
+        <li>📚 Estudo <b>SQL</b> a fundo e me preparo para a certificação <b>AWS Certified Cloud Practitioner</b></li>
+        <li>🌱 Quero trabalhar em sistemas feitos para durar: estáveis hoje, prontos para crescer</li>
       </ul>
     </td>
     <td width="38%" align="center">
@@ -91,20 +91,20 @@
     <td width="33%" valign="top" align="center">
       <b>🏥 Alerta Med</b><br/>
       <sub>TCC · UX, MongoDB e testes</sub><br/><br/>
-      Plataforma de acessibilidade para a área da saúde, feita em equipe de sete pessoas.<br/><br/>
-      <a href="https://github.com/yuriiSw/PROJETO-AlertaMed">Ver código →</a>
+      Plataforma de acessibilidade para a área da saúde, desenvolvida em uma equipe de sete pessoas.<br/><br/>
+      <a href="https://github.com/yuriiSw/PROJETO-AlertaMed">Ver código no GitHub →</a>
     </td>
     <td width="33%" valign="top" align="center">
       <b>🎬 Sistema de Locadora</b><br/>
       <sub>Acadêmico · Full stack</sub><br/><br/>
-      Aplicação com autenticação, CRUD completo e banco de dados integrado.<br/><br/>
-      <a href="https://github.com/yuriiSw/Projeto-Locadora-">Ver código →</a>
+      Aplicação com autenticação, CRUD completo e persistência em banco de dados.<br/><br/>
+      <a href="https://github.com/yuriiSw/Projeto-Locadora-">Ver código no GitHub →</a>
     </td>
     <td width="33%" valign="top" align="center">
       <b>🗂️ Base de RH</b><br/>
       <sub>Acadêmico · Modelagem de dados</sub><br/><br/>
-      Banco de dados com relacionamentos, validações, gráficos e exportação para Excel.<br/><br/>
-      <a href="https://github.com/yuriiSw/BD_RH_FMU_Yuri_5s">Ver código →</a>
+      Banco de dados com relacionamentos entre tabelas, validações, gráficos e exportação para Excel.<br/><br/>
+      <a href="https://github.com/yuriiSw/BD_RH_FMU_Yuri_5s">Ver código no GitHub →</a>
     </td>
   </tr>
 </table>
@@ -119,15 +119,15 @@
 
 <div align="center">
   <a href="https://github.com/yuriiSw" target="_blank" rel="noopener">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=yuriiSw&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&border_radius=12&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&bg_color=0d1117" alt="Estatísticas do GitHub"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=yuriiSw&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&border_radius=12&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&bg_color=0d1117" alt="Card com as estatísticas de yuriiSw no GitHub"/>
   </a>
   <a href="https://github.com/yuriiSw?tab=repositories" target="_blank" rel="noopener">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuriiSw&theme=tokyonight&hide_border=true&layout=compact&locale=pt-br&border_radius=12&title_color=00d9ff&text_color=c9d1d9&bg_color=0d1117&langs_count=8" alt="Linguagens mais usadas"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuriiSw&theme=tokyonight&hide_border=true&layout=compact&locale=pt-br&border_radius=12&title_color=00d9ff&text_color=c9d1d9&bg_color=0d1117&langs_count=8" alt="Card com as linguagens mais usadas nos repositórios de yuriiSw"/>
   </a>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=yuriiSw&theme=tokyonight&hide_border=true&locale=pt_BR&border_radius=12&stroke=00d9ff&ring=00d9ff&fire=ff6b6b&currStreakLabel=00d9ff" alt="Sequência de contribuições"/>
+  <img src="https://streak-stats.demolab.com?user=yuriiSw&theme=tokyonight&hide_border=true&locale=pt_BR&border_radius=12&stroke=00d9ff&ring=00d9ff&fire=ff6b6b&currStreakLabel=00d9ff" alt="Card com a sequência de contribuições de yuriiSw no GitHub"/>
 </div>
 
 <!-- ================= DIVISOR ================= -->
@@ -155,10 +155,10 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/yuriwds/" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Yuri Woycick"/>
   </a>
   <a href="mailto:yuriwoycick@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
+    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar e-mail para yuriwoycick@gmail.com"/>
   </a>
 </div>
 
