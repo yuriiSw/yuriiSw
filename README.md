@@ -48,12 +48,12 @@
   <tr>
     <td width="62%" valign="top">
       <ul>
-        <li>🎓 <b>Bacharel em Sistemas de Informação</b> — FMU (2022–2025)</li>
-        <li>💼 Atualmente <b>Analista de TI</b> e <b>Desenvolvedor Backend</b></li>
-        <li>🏢 Experiência em suporte N1/N2 no <b>Procon-SP</b> e no <b>Mercado Livre</b></li>
-        <li>🎯 Foco em <b>bancos de dados</b>, <b>infraestrutura</b> e <b>automação</b></li>
-        <li>📚 Estudando <b>SQL</b> e me preparando para a <b>AWS Certified Cloud Practitioner</b></li>
-        <li>🌱 Em busca de oportunidades para construir soluções <b>robustas e escaláveis</b></li>
+        <li>🎓 Formado em <b>Sistemas de Informação</b> pela FMU (2022–2025)</li>
+        <li>💼 Atuo como <b>Analista de TI</b> e <b>Desenvolvedor Backend</b></li>
+        <li>🏢 Passei pelo suporte N1 e N2 no <b>Procon-SP</b> e no <b>Mercado Livre</b></li>
+        <li>🎯 Meu foco hoje está em <b>bancos de dados</b>, <b>infraestrutura</b> e <b>automação</b></li>
+        <li>📚 Estudo <b>SQL</b> a fundo e me preparo para a <b>AWS Certified Cloud Practitioner</b></li>
+        <li>🌱 Busco oportunidades para trabalhar em sistemas <b>estáveis e preparados para crescer</b></li>
       </ul>
     </td>
     <td width="38%" align="center">
@@ -66,7 +66,7 @@
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt=""/>
 
 <!-- ================= TECH STACK ================= -->
-## 🛠️ Tecnologias & Ferramentas
+## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
 
@@ -74,7 +74,7 @@
 
 <img src="https://skillicons.dev/icons?i=php,js,python,cpp,html,css&theme=dark&perline=6" alt="PHP, JavaScript, Python, C++, HTML e CSS"/>
 
-**🗄️ Dados, Cloud & Ferramentas**
+**🗄️ Dados, Cloud e ferramentas**
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,git,github,linux,vscode&theme=dark&perline=7" alt="MySQL, MongoDB, AWS, Git, GitHub, Linux e VS Code"/>
 
@@ -91,25 +91,25 @@
     <td width="33%" valign="top" align="center">
       <b>🏥 Alerta Med</b><br/>
       <sub>TCC · UX, MongoDB e testes</sub><br/><br/>
-      Plataforma de acessibilidade para o setor da saúde, feita em equipe de sete pessoas.<br/><br/>
+      Plataforma de acessibilidade para a área da saúde, feita em equipe de sete pessoas.<br/><br/>
       <a href="https://github.com/yuriiSw/PROJETO-AlertaMed">Ver código →</a>
     </td>
     <td width="33%" valign="top" align="center">
       <b>🎬 Sistema de Locadora</b><br/>
       <sub>Acadêmico · Full stack</sub><br/><br/>
-      Autenticação, CRUD completo e integração com banco de dados.<br/><br/>
+      Aplicação com autenticação, CRUD completo e banco de dados integrado.<br/><br/>
       <a href="https://github.com/yuriiSw/Projeto-Locadora-">Ver código →</a>
     </td>
     <td width="33%" valign="top" align="center">
       <b>🗂️ Base de RH</b><br/>
       <sub>Acadêmico · Modelagem de dados</sub><br/><br/>
-      Banco de RH com relacionamentos, validações, gráficos e exportação para Excel.<br/><br/>
+      Banco de dados com relacionamentos, validações, gráficos e exportação para Excel.<br/><br/>
       <a href="https://github.com/yuriiSw/BD_RH_FMU_Yuri_5s">Ver código →</a>
     </td>
   </tr>
 </table>
 
-<p align="center"><sub>Mais detalhes, contexto e capturas de tela no <a href="https://yuriisw.github.io/portifoliov1/">portfólio</a>.</sub></p>
+<p align="center"><sub>Quer ver telas e mais contexto sobre cada projeto? Dá uma olhada no <a href="https://yuriisw.github.io/portifoliov1/">meu portfólio</a>.</sub></p>
 
 <!-- ================= DIVISOR ================= -->
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt=""/>
@@ -150,7 +150,7 @@
 
 <p align="center">
   Estou aberto a oportunidades em <b>suporte de TI</b>, <b>infraestrutura</b>, <b>dados</b> e <b>desenvolvimento backend</b>.<br/>
-  Se o seu time precisa de alguém que investigue até a causa raiz, me chama.
+  Se o seu time precisa de alguém que investiga até chegar à causa raiz, me chama.
 </p>
 
 <div align="center">
